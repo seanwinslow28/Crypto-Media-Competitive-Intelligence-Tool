@@ -1,0 +1,22 @@
+# .codex/config.example.toml
+# Copy to ~/.codex/config.toml (user-level). Values here are illustrative—
+# check the Codex CLI docs for the authoritative key names.
+
+[agent]
+# The default model; Codex will select GPT‑5‑Codex automatically when signed in.
+model = "gpt-5-codex"
+# Reasoning: auto|low|medium|high (choose higher for refactors)
+reasoning_effort = "auto"
+
+[approvals]
+# read-only|auto|full; start with auto and escalate only when needed.
+mode = "auto"
+
+[mcp_servers]
+# Example MCP server definitions (disabled by default).
+# notion = { command = "node", args = ["mcp/notion/index.js"] }
+# slack  = { command = "python", args = ["mcp/slack_server.py"] }
+
+[cloud]
+# Allowed domains when enabling internet access in cloud runs.
+allowed_domains = ["pypi.org", "registry.npmjs.org", "deb.debian.org"]

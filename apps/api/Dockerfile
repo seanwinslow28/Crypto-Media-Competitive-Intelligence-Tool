@@ -1,4 +1,4 @@
-FROM python:3.11-slim AS builder
+FROM python:3.13-slim AS builder
 
 # Install system dependencies for compilation
 RUN apt-get update && apt-get install -y \
@@ -14,7 +14,7 @@ RUN pip install --no-cache-dir --upgrade pip setuptools wheel && \
     pip install --no-cache-dir asyncpg  # Add asyncpg for better performance
 
 # Production stage
-FROM python:3.11-slim
+FROM python:3.13-slim
 
 # Create non-root user
 RUN useradd -m -u 1000 appuser && \

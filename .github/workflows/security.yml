@@ -99,7 +99,7 @@ jobs:
         run: mypy app/ --json-report mypy-report || true
 
       - name: Upload SAST results
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: sast-reports
           path: |

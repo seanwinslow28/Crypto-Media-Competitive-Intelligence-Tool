@@ -24,7 +24,7 @@
     "next": "15.4.5",
     "react": "^19.0.0-rc",
     "react-dom": "^19.0.0-rc",
-    "recharts": "^2.13.0",
+    "recharts": "^3.2.1",
     "tailwind-merge": "^2.5.4",
     "tailwindcss-animate": "^1.0.7"
   },
